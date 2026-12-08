@@ -3,16 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://cloudflareinsights.com; frame-src https://challenges.cloudflare.com; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://gulegizjjxtxgphjjlvo.supabase.co https://cloudflareinsights.com; frame-src https://challenges.cloudflare.com; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>The Heim Method | Evidence-Based Coaching, Gold Coast</title>
-<meta name="description" content="Evidence-based online and in-person personal training with Matthew Heim in Gold Coast, Queensland. Coaching for Australia and New Zealand. One-on-one coaching, in-person PT, and standalone training programmes.">
+<meta name="description" content="One-on-one training and nutrition coaching with Matthew Heim. Online across Australia and New Zealand, in person on the Gold Coast. Hit your target by week 12, or he coaches you free until you do.">
+<link rel="canonical" href="https://heimmethodlp.com/">
+<meta name="theme-color" content="#060606">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Heim Method">
+<meta property="og:url" content="https://heimmethodlp.com/">
+<meta property="og:title" content="The Heim Method | Train with a method, not a guess">
+<meta property="og:description" content="One-on-one training and nutrition coaching with Matthew Heim. Hit your target by week 12, or he coaches you free until you do.">
+<meta property="og:image" content="https://heimmethodlp.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Matthew Heim in the cage at his Gold Coast gym, beside the words: Train with a method, not a guess.">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="preload" href="fonts/AlteHaasGrotesk-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=5">
+<link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
 
@@ -50,10 +62,14 @@
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <h1>Train with a <em>method</em>, not a guess.</h1>
-        <p class="hero-sub">Personalised 1-on-1 training and nutrition built around your goals. Understanding your preferences and lifestyle.</p>
+        <p class="hero-sub">Personalised 1-on-1 training and nutrition, built around your goals, your lifestyle and the food you like.</p>
+        <a class="hero-guarantee" href="#guarantee">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span><strong>12-week guarantee.</strong> Hit your target by week&nbsp;12, or I coach you free until you do.</span>
+        </a>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#start-here">Start Here</a>
-          <span class="hero-meta">Straight to me</span>
+          <span class="hero-meta">Free to apply. It comes straight to me.</span>
         </div>
       </div>
       <div class="hero-media">
@@ -83,6 +99,7 @@
             <h3>One-on-one online coaching</h3>
             <p>A custom programme delivered through the training app I built myself, with weekly check-ins on load, reps, and recovery. Your plan moves as your life does, not the other way round.</p>
             <span class="tag">12-week minimum · Anywhere</span>
+            <a class="split-cta" href="#start-here" data-interest="online">Apply for online coaching →</a>
           </div>
         </article>
         <article class="split flip">
@@ -91,9 +108,10 @@
           </div>
           <div class="split-copy">
             <span class="num">02</span>
-            <h3>In-person PT (only if you're in the Gold Coast)</h3>
-            <p>One-to-one sessions on the Gold Coast. Technique corrected in real time, no wasted reps, no guessing whether you're doing it right.</p>
+            <h3>In-person PT, Gold Coast only</h3>
+            <p>One-to-one sessions on the Gold Coast. I watch every rep and fix your technique on the spot.</p>
             <span class="tag">Sessions · Gold Coast</span>
+            <a class="split-cta" href="#start-here" data-interest="in_person">Apply for in-person PT →</a>
           </div>
         </article>
       </div>
@@ -265,7 +283,7 @@
 
           <div class="fstep" data-step="6" hidden>
             <h3>Where do I send it?</h3>
-            <p class="hint">Straight to me. Nowhere else, no list, no automation.</p>
+            <p class="hint">Straight to me. I'm the only one who reads it.</p>
             <div class="f-field">
               <label for="fullName">Full name</label>
               <input type="text" id="fullName" name="Full name" autocomplete="name" placeholder="Jane Smith" maxlength="80" required>
@@ -302,34 +320,29 @@
           <!-- bots fill this in, humans never see it -->
           <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
 
-          <!-- how long the form was open. Bots post instantly; the endpoint
-               rejects anything under five seconds. -->
-          <input type="hidden" name="_elapsed" id="elapsedField" value="">
-
-          <!-- Cloudflare Turnstile renders here once TURNSTILE_SITEKEY is set below -->
-          <div id="turnstileSlot"></div>
-
           <div class="funnel-nav">
             <button type="button" class="fbtn fbtn-back" id="prevBtn" hidden>← Back</button>
             <button type="button" class="fbtn fbtn-next" id="nextBtn" disabled>Next →</button>
             <button type="submit" class="fbtn fbtn-next" id="submitBtn" hidden>Send application</button>
           </div>
+          <!-- shown if the server asks for a correction, such as an email address it cannot use -->
+          <p class="form-error" id="formError" role="alert" hidden></p>
+          <!-- a slow connection should say so instead of looking frozen -->
+          <p class="send-note" id="sendNote" role="status" hidden>Still sending. This can take a few seconds.</p>
         </form>
 
         <div id="confirm" hidden>
           <div class="confirm-box" id="confirmSent" hidden>
             <h3>It's with me.</h3>
             <p>Your application has been sent. I read every one myself and I'll come back to you directly.</p>
-            <p class="confirm-meta">Nothing else for you to do.</p>
+            <p class="confirm-next">Want to get moving sooner? Book a free 15-minute call and pick a time that suits you.</p>
+            <a class="btn btn-primary" href="https://calendly.com/theheimmethod/15min-coaching-interview">Book your call →</a>
           </div>
 
-          <div class="confirm-box" id="confirmFallback" hidden>
-            <h3>Almost there.</h3>
-            <p>That didn't send automatically. Copy your answers below and email them over, or send them as an Instagram DM, and you'll be in exactly the same queue.</p>
-            <textarea id="confirmText" readonly></textarea>
-            <a class="btn btn-primary" href="#" id="mailtoRetry">Open email app</a>
-            <button type="button" class="btn btn-ghost" id="copyBtn">Copy answers</button>
-            <span class="copy-status" id="copyStatus"></span>
+          <div class="confirm-box" id="confirmHolding" role="status" hidden>
+            <h3>Still sending.</h3>
+            <p>It hasn't gone through yet. Keep this page open and it will keep trying by itself. There's nothing you need to do.</p>
+            <p class="confirm-alt">Rather not wait? <a href="#" id="mailtoRetry">Email it to me</a> or <a href="https://calendly.com/theheimmethod/15min-coaching-interview">book a free 15-minute call</a>.</p>
           </div>
         </div>
       </div>
@@ -570,7 +583,7 @@
     fd.forEach(function(value, key){
       if(String(value).trim() === '') return;
       // internal fields: never show these to the applicant
-      if(key === 'botcheck' || key === '_elapsed' || key.indexOf('cf-turnstile') === 0) return;
+      if(key === 'botcheck') return;
       lines.push(key + ': ' + value);
     });
     return lines.join('\n');
@@ -583,50 +596,178 @@
     return 'mailto:theheimmethod@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
   }
 
-  // Google Apps Script web app. Everything lands in Matthew's own Google account:
-  // one row per application in the Sheet, plus an email. Replace with the /exec URL
-  // from Deploy > New deployment. See HeimMethod-Applications.gs for the script.
-  var ENDPOINT = 'https://script.google.com/macros/s/AKfycbx-j66q895XzfI3Cy04aJXaedlozc0bg_iizKV7pemNygPtH_inFBu3xU7W6iMohDs/exec';
+  // ---------- sending the application ----------
+  // The form posts to lead-intake, an edge function in the Heim Method app's own
+  // backend. It files the lead in the app's Leads pipeline, sends Matthew a push,
+  // and emails him every answer. Nothing here asks the applicant to send anything
+  // themselves: if a request cannot get through, the page keeps it and keeps
+  // trying on its own.
+  var ENDPOINT = 'https://gulegizjjxtxgphjjlvo.supabase.co/functions/v1/lead-intake';
+  var PENDING_KEY = 'hm_pending_application';
+  var PENDING_MAX_AGE = 30 * 24 * 60 * 60 * 1000;
 
-  // ---------- bot protection ----------
-  // This URL is public: a static page has to carry it in its source, and no
-  // amount of client-side cleverness hides it. So the real checks all live
-  // server-side in the Apps Script. What the page does is give that script
-  // things to check: a honeypot, how long the form was open, and a Turnstile
-  // token once one is configured.
+  // the form's field names, and the names lead-intake files them under
+  var FIELD_MAP = {
+    'Full name': 'full_name', 'Email': 'email', 'Dial code': 'dial_code', 'Phone': 'phone',
+    'Country': 'country', 'Instagram': 'instagram', 'Goal': 'goal', 'Age': 'age',
+    'Identify': 'identify', 'Training days': 'training_days', 'Commitment': 'message'
+  };
 
-  // Paste the Turnstile site key from Cloudflare > Turnstile to switch it on.
-  // Left empty, the form works exactly as it does now.
-  var TURNSTILE_SITEKEY = '';
+  // which coaching option they clicked through from, if any
+  var chosenInterest = '';
+  Array.prototype.forEach.call(document.querySelectorAll('[data-interest]'), function(a){
+    a.addEventListener('click', function(){ chosenInterest = a.getAttribute('data-interest'); });
+  });
 
-  var formOpenedAt = Date.now();
-
-  if (TURNSTILE_SITEKEY) {
-    var ts = document.createElement('script');
-    ts.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js';
-    ts.async = true;
-    ts.defer = true;
-    document.head.appendChild(ts);
-
-    var slot = document.getElementById('turnstileSlot');
-    slot.className = 'cf-turnstile';
-    slot.setAttribute('data-sitekey', TURNSTILE_SITEKEY);
-    slot.setAttribute('data-theme', 'dark');
-    slot.setAttribute('data-size', 'flexible');
+  function buildPayload(){
+    var out = new URLSearchParams();
+    new FormData(form).forEach(function(value, key){
+      var v = String(value).trim();
+      if(v === '') return;
+      if(key === 'botcheck'){ out.append('_gotcha', '1'); return; }           // the honeypot
+      var name = FIELD_MAP[key];
+      if(!name) return;
+      if(name === 'dial_code' && !/^\+\d+$/.test(v)) return;                  // "Other" carries no code
+      if(name === 'training_days'){ v = v.replace(/\s*days?$/i, ''); }        // "3 days" is filed as 3
+      out.append(name, v);
+    });
+    if(chosenInterest){ out.append('interest', chosenInterest); }
+    try {
+      // a link such as heimmethodlp.com/?utm_source=instagram files the lead under Instagram
+      var utm = new URLSearchParams(window.location.search).get('utm_source');
+      if(utm){ out.append('utm_source', utm.slice(0, 40)); }
+    } catch(e){}
+    return out.toString();
   }
 
-  function showResult(sent){
-    var wrap = document.getElementById('confirm');
-    document.getElementById('confirmSent').hidden = !sent;
-    document.getElementById('confirmFallback').hidden = sent;
-    if(!sent){
-      document.getElementById('confirmText').value = buildSummary();
-      document.getElementById('mailtoRetry').setAttribute('href', buildMailto());
+  // One request. Resolves {sent:true}, or {sent:false, message} when the server asks
+  // for a correction. Rejects for anything that might work on another try: no
+  // connection, a busy or failing server, or a reply that is not the function's own
+  // JSON. Treating an error page as "sent" is how an application disappears without
+  // anyone knowing.
+  function postOnce(body){
+    return fetch(ENDPOINT, {
+      method: 'POST',
+      // form-encoded is a "simple" request, so the browser sends it with no preflight
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+      body: body,
+      // lets the request finish if the tab is closed mid-send
+      keepalive: true
+    }).then(function(r){
+      return r.json().catch(function(){ return null; }).then(function(data){
+        if(r.ok && data && data.ok === true){ return { sent: true }; }
+        if(r.status === 400){
+          return { sent: false, message: (data && data.error) || 'Please check your details and try again.' };
+        }
+        throw new Error('not sent: ' + r.status);
+      });
+    });
+  }
+
+  function sendWithRetries(body, waits){
+    var i = 0;
+    function attempt(){
+      return postOnce(body).catch(function(err){
+        if(i >= waits.length){ throw err; }
+        var wait = waits[i++];
+        return new Promise(function(resolve){ setTimeout(resolve, wait); }).then(attempt);
+      });
     }
-    form.hidden = true;
-    wrap.hidden = false;
-    wrap.scrollIntoView({block:'start', behavior:'smooth'});
+    return attempt();
   }
+
+  // An application that has not gone through is kept in this browser, so it survives
+  // a closed tab. Private browsing can refuse storage; then it is only kept in memory.
+  function savePending(body){
+    try { localStorage.setItem(PENDING_KEY, JSON.stringify({ body: body, at: Date.now() })); } catch(e){}
+  }
+  function clearPending(){
+    try { localStorage.removeItem(PENDING_KEY); } catch(e){}
+  }
+  function readPending(){
+    try {
+      var p = JSON.parse(localStorage.getItem(PENDING_KEY) || 'null');
+      if(p && typeof p.body === 'string' && Date.now() - p.at < PENDING_MAX_AGE){ return p.body; }
+      if(p){ clearPending(); }
+    } catch(e){}
+    return null;
+  }
+
+  function showPanel(which){
+    var wrap = document.getElementById('confirm');
+    document.getElementById('confirmSent').hidden = which !== 'sent';
+    document.getElementById('confirmHolding').hidden = which !== 'holding';
+    form.hidden = true;
+    // "Question 6 of 6" has nothing to say once the questions are over
+    document.querySelector('.funnel-top').hidden = true;
+    wrap.hidden = false;
+    // a sent application leaves for the thank-you page straight away, so only the
+    // holding panel needs bringing into view
+    if(which === 'holding'){ wrap.scrollIntoView({block:'start', behavior:'smooth'}); }
+  }
+
+  // the server wants something corrected: put the form back with its message
+  function backToForm(message){
+    document.getElementById('confirm').hidden = true;
+    document.querySelector('.funnel-top').hidden = false;
+    form.hidden = false;
+    var err = document.getElementById('formError');
+    err.textContent = message;
+    err.hidden = false;
+  }
+
+  // ---------- when it will not go through ----------
+  // The page re-sends every few seconds, and the moment the connection comes back
+  // or the tab is looked at again. The applicant does nothing.
+  var holdTimer = null;
+  var holdBusy = false;
+  var holdBody = null;
+
+  function stopHolding(){
+    if(holdTimer !== null){ clearInterval(holdTimer); holdTimer = null; }
+    holdBody = null;
+  }
+
+  function finish(){
+    clearPending();
+    stopHolding();
+    showPanel('sent');
+    // The thank-you page is where the booking step lives, and a visit to it is what
+    // counts as an application in the analytics. replace() keeps the filled-in form
+    // out of the back button.
+    window.location.replace('thanks.html');
+  }
+
+  function holdTry(){
+    if(holdBusy || holdBody === null){ return; }
+    holdBusy = true;
+    postOnce(holdBody).then(function(result){
+      holdBusy = false;
+      if(result.sent){ finish(); }
+      else { stopHolding(); clearPending(); backToForm(result.message); }
+    }).catch(function(){ holdBusy = false; });
+  }
+
+  function startHolding(body){
+    holdBody = body;
+    savePending(body);
+    document.getElementById('mailtoRetry').setAttribute('href', buildMailto());
+    showPanel('holding');
+    if(holdTimer === null){ holdTimer = setInterval(holdTry, 8000); }
+  }
+
+  window.addEventListener('online', holdTry);
+  document.addEventListener('visibilitychange', function(){ if(!document.hidden){ holdTry(); } });
+
+  // An application left over from an earlier visit that never got through: send it now.
+  (function(){
+    var left = readPending();
+    if(left === null){ return; }
+    postOnce(left).then(function(){
+      // sent, or refused for good: either way there is nothing left to keep
+      clearPending();
+    }).catch(function(){});
+  })();
 
   form.addEventListener('submit', function(e){
     e.preventDefault();
@@ -638,51 +779,28 @@
     submitBtn.disabled = true;
     var label = submitBtn.textContent;
     submitBtn.textContent = 'Sending…';
+    document.getElementById('formError').hidden = true;
 
-    // url-encoded keeps this a "simple" request, so the browser sends it straight
-    // through with no CORS preflight, which Apps Script does not answer
-    document.getElementById('elapsedField').value =
-      String(Math.round((Date.now() - formOpenedAt) / 1000));
+    var body = buildPayload();
+    var sendNote = document.getElementById('sendNote');
+    var slowTimer = setTimeout(function(){ sendNote.hidden = false; }, 3500);
 
-    var payload = new URLSearchParams();
-    new FormData(form).forEach(function(value, key){
-      if(String(value).trim() !== '') payload.append(key, value);
-    });
-
-    fetch(ENDPOINT, {
-      method: 'POST',
-      body: payload,
-      redirect: 'follow'
-    })
-    .then(function(r){ return r.json().catch(function(){ return {success: r.ok}; }); })
-    .then(function(data){
-      if(data && data.success){ showResult(true); }
-      else { throw new Error((data && data.message) || 'rejected'); }
+    // four attempts over about ten seconds before it is treated as stuck
+    sendWithRetries(body, [1500, 3000, 6000])
+    .then(function(result){
+      if(result.sent){ finish(); }
+      else { backToForm(result.message); }
     })
     .catch(function(){
-      // offline, blocked, key not set: never lose the application
-      showResult(false);
+      startHolding(body);
     })
     .then(function(){
+      clearTimeout(slowTimer);
+      sendNote.hidden = true;
       submitBtn.dataset.busy = '0';
       submitBtn.disabled = false;
       submitBtn.textContent = label;
     });
-  });
-
-  document.getElementById('copyBtn').addEventListener('click', function(){
-    var status = document.getElementById('copyStatus');
-    var text = document.getElementById('confirmText').value;
-    if(navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(text).then(function(){
-        status.textContent = 'Copied.';
-      }).catch(function(){
-        status.textContent = 'Select the text above and copy manually.';
-      });
-    } else {
-      status.textContent = 'Select the text above and copy manually.';
-    }
-    setTimeout(function(){ status.textContent = ''; }, 4000);
   });
 
   renderStep();

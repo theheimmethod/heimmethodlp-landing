@@ -1120,7 +1120,6 @@
     .carousel-btn.next{right:8px;}
   }
   @media (max-width:520px){
-    .header-cta{display:none;}
     .process-list{grid-template-columns:1fr;}
     .section-note{text-align:left;}
     .opt-grid{grid-template-columns:1fr;}
@@ -1128,6 +1127,88 @@
     .thumb{flex:0 0 140px;}
   }
 
+
+
+  /* ============================================================
+     LEAD PATH (Dec 2026)
+     ============================================================ */
+
+  /* ---------- hero: the guarantee, above the fold ---------- */
+  .hero-guarantee{
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+    margin-top:22px;
+    max-width:46ch;
+    padding:12px 16px 12px 14px;
+    border:1px solid var(--card-line);
+    border-left:2px solid var(--blue-bright);
+    background:rgba(19,56,190,0.10);
+    color:var(--paper-dim);
+    font-size:0.96rem;
+    line-height:1.45;
+    text-decoration:none;
+    transition:background .15s ease, border-color .15s ease;
+  }
+  .hero-guarantee svg{flex:0 0 18px;width:18px;height:18px;margin-top:2px;color:var(--blue-bright);}
+  .hero-guarantee strong{color:var(--paper);font-weight:600;}
+  .hero-guarantee:hover{background:rgba(19,56,190,0.18);border-color:var(--blue-bright);}
+  .hero-guarantee:focus-visible{outline:2px solid var(--blue-bright);outline-offset:2px;}
+  .hero-guarantee + .hero-actions{margin-top:26px;}
+
+  /* ---------- coaching rows: each option leads to the form ---------- */
+  .split-cta{
+    align-self:flex-start;
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    padding:6px 0;
+    font-family:var(--font-mono);
+    font-size:0.76rem;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    text-decoration:none;
+    color:var(--blue-bright);
+    border-bottom:1px solid transparent;
+    transition:color .15s ease, border-color .15s ease;
+  }
+  .split-cta:hover{color:var(--paper);border-bottom-color:var(--paper-dim);}
+  .split-cta:focus-visible{outline:2px solid var(--blue-bright);outline-offset:3px;}
+
+  /* ---------- funnel: the long send, and what happens after ---------- */
+  .send-note{
+    margin:14px 0 0;
+    text-align:center;
+    font-family:var(--font-mono);
+    font-size:0.74rem;
+    letter-spacing:0.04em;
+    color:var(--mono-text);
+  }
+  /* the question counter is hidden once a result shows, so the panel needs its own top edge */
+  #confirm{padding-top:clamp(20px,4vw,40px);}
+  #confirm .confirm-next{color:var(--paper);}
+  #confirm .confirm-alt{margin:2px 0 0;}
+  #confirm .confirm-alt a{color:var(--blue-bright);}
+  .form-error{
+    margin:14px 0 0;
+    text-align:center;
+    font-size:0.92rem;
+    color:#ff9d94;
+  }
+
+  /* ---------- header: keep the way in visible on a phone ---------- */
+  @media (max-width:860px){
+    .header-cta{order:2;margin-left:auto;}
+    .nav-toggle{order:3;}
+  }
+  @media (max-width:520px){
+    .site-header .wrap{gap:10px;}
+    .header-cta{padding:10px 12px;font-size:0.7rem;letter-spacing:0.05em;}
+  }
+  /* too narrow to fit it beside the wordmark; the menu still has the link */
+  @media (max-width:350px){
+    .header-cta{display:none;}
+  }
 
   /* ============================================================
      ACCESSIBILITY PREFERENCES
